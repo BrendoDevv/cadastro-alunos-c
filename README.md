@@ -31,7 +31,7 @@ Sistema de linha de comando para cadastrar alunos, lançar notas, calcular médi
 Requer `gcc` e `make` (Linux, macOS ou Windows com MinGW/WSL).
 
 ```bash
-git clone https://github.com/BreeeNN/cadastro-alunos-c.git
+git clone https://github.com/BrendoDevv/cadastro-alunos-c.git
 cd cadastro-alunos-c
 make
 ./cadastro
